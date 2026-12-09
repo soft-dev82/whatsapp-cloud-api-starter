@@ -195,11 +195,3 @@ Incoming payloads are validated with HMAC SHA-256 signature verification.
 pytest tests/ -v
 ```
 
----
-
-## 📝 License
-
-MIT License
-Free to use, modify, and distribute.
-
----
